@@ -1,0 +1,131 @@
+[
+  {
+    "event_id": "EVT-SAMPLE-0001",
+    "order_id": "ORD-SAMPLE-101",
+    "customer_id": "CUST-101",
+    "event_type": "ORDER_CREATED",
+    "event_timestamp": "2026-12-20T10:00:00Z",
+    "payload": {
+      "order_status": "CREATED",
+      "payment_status": "PENDING",
+      "amount": 11498.0,
+      "currency": "INR",
+      "city": "Hyderabad",
+      "items": [
+        {
+          "product_id": "PRD-1001",
+          "product_name": "Wireless Noise-Cancelling Headphones",
+          "quantity": 1,
+          "unit_price": 4999.0
+        },
+        {
+          "product_id": "PRD-1006",
+          "product_name": "Smart Fitness Watch Pro",
+          "quantity": 1,
+          "unit_price": 6499.0
+        }
+      ]
+    }
+  },
+  {
+    "event_id": "EVT-SAMPLE-0002",
+    "order_id": "ORD-SAMPLE-101",
+    "customer_id": "CUST-101",
+    "event_type": "PAYMENT_COMPLETED",
+    "event_timestamp": "2026-12-20T10:01:30Z",
+    "payload": {
+      "payment_method": "UPI",
+      "transaction_id": "TXN-88412031",
+      "amount": 11498.0,
+      "currency": "INR"
+    }
+  },
+  {
+    "event_id": "EVT-SAMPLE-0003",
+    "order_id": "ORD-SAMPLE-102",
+    "customer_id": "CUST-102",
+    "event_type": "ORDER_CREATED",
+    "event_timestamp": "2026-12-20T10:02:00Z",
+    "payload": {
+      "order_status": "CREATED",
+      "payment_status": "PENDING",
+      "amount": 6998.0,
+      "currency": "INR",
+      "city": "Bengaluru",
+      "items": [
+        {
+          "product_id": "PRD-1002",
+          "product_name": "Mechanical Keyboard (Hot-Swappable)",
+          "quantity": 2,
+          "unit_price": 3499.0
+        }
+      ]
+    }
+  },
+  {
+    "event_id": "EVT-SAMPLE-0004",
+    "order_id": "ORD-SAMPLE-102",
+    "customer_id": "CUST-102",
+    "event_type": "PAYMENT_FAILED",
+    "event_timestamp": "2026-12-20T10:03:10Z",
+    "payload": {
+      "payment_method": "CREDIT_CARD",
+      "failure_reason": "INSUFFICIENT_FUNDS",
+      "amount": 6998.0,
+      "attempt_number": 1
+    }
+  },
+  {
+    "event_id": "EVT-SAMPLE-0005",
+    "order_id": "ORD-SAMPLE-103",
+    "customer_id": "CUST-105",
+    "event_type": "ORDER_CREATED",
+    "event_timestamp": "2026-12-20T10:04:00Z",
+    "payload": {
+      "order_status": "CREATED",
+      "payment_status": "PENDING",
+      "amount": 22999.0,
+      "currency": "INR",
+      "city": "Hyderabad",
+      "items": [
+        {
+          "product_id": "PRD-1003",
+          "product_name": "27-Inch 4K IPS Monitor",
+          "quantity": 1,
+          "unit_price": 22999.0
+        }
+      ]
+    }
+  },
+  {
+    "event_id": "EVT-SAMPLE-0006",
+    "order_id": "ORD-SAMPLE-103",
+    "customer_id": "CUST-105",
+    "event_type": "ORDER_CANCELLED",
+    "event_timestamp": "2026-12-20T10:05:45Z",
+    "payload": {
+      "cancellation_reason": "CUSTOMER_REQUEST",
+      "cancelled_by": "CUSTOMER"
+    }
+  },
+  {
+    "event_id": "EVT-SAMPLE-0002",
+    "order_id": "ORD-SAMPLE-101",
+    "customer_id": "CUST-101",
+    "event_type": "PAYMENT_COMPLETED",
+    "event_timestamp": "2026-12-20T10:01:30Z",
+    "payload": {
+      "payment_method": "UPI",
+      "transaction_id": "TXN-88412031",
+      "amount": 11498.0,
+      "currency": "INR"
+    }
+  },
+  {
+    "event_id": "EVT-SAMPLE-INVALID",
+    "order_id": "ORD-BAD-999",
+    "event_type": "UNKNOWN_EVENT",
+    "event_timestamp": "2026-12-20T10:06:00Z",
+    "payload": {}
+  }
+]
